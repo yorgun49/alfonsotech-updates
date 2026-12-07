@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "1.4.97",
-    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.97.exe",
+    "version":  "1.4.98",
+    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.98.exe",
     "fallbackUrls":  [
-                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.97.exe"
+                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.98.exe"
                      ],
-    "sha256":  "473798D1272842558E44BEDBA038736E4CACBAF18BD3126160FE3D58A031180A",
-    "releaseNotes":  "v1.4.97 surumu yayinlandi.",
+    "sha256":  "65BF034873A3D47096F8A5D63B305A127899B7289919911C1AC9C4E7F420D343",
+    "releaseNotes":  "v1.4.98 surumu yayinlandi.",
     "mandatory":  false,
-    "releaseDate":  "2026-12-01",
+    "releaseDate":  "2026-12-07",
     "dryRun":  false,
     "signed":  true
 }
