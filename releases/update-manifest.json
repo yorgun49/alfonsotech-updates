@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.4.101",
-    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.101.exe",
+    "version":  "1.4.102",
+    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.102.exe",
     "fallbackUrls":  [
-                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.101.exe"
+                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.102.exe"
                      ],
-    "sha256":  "944DA8DA87BC3531CEC1805C0D16EE4622F7104478D1103A477CD5A9C098FFD4",
-    "releaseNotes":  "v1.4.101 surumu yayinlandi.",
+    "sha256":  "E4B7970906B4F239C3F4D8581A22335FBD171204612161B469B41E336443301A",
+    "releaseNotes":  "Trendyol siparis durum guncellemeleri duzeltildi.",
     "mandatory":  false,
     "releaseDate":  "2026-12-26",
     "dryRun":  false,
