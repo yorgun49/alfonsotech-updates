@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "1.4.102",
-    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.102.exe",
+    "version":  "1.4.103",
+    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.103.exe",
     "fallbackUrls":  [
-                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.102.exe"
+                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.103.exe"
                      ],
-    "sha256":  "E4B7970906B4F239C3F4D8581A22335FBD171204612161B469B41E336443301A",
-    "releaseNotes":  "Trendyol siparis durum guncellemeleri duzeltildi.",
+    "sha256":  "2CB1D0CFF958A46C7CD396B1CA13EBBDD8F8F57E6074051D9E3889BD71F98048",
+    "releaseNotes":  "Hepsiburada, N11, Idefix, PttAvm, Pazarama ve CicekSepeti: siparis durumlari, fatura tutarlari, stok ve fiyat gonderimi, iade ve musteri sorulari duzeltildi. Tum bilgisayarlarda guncellenmesi gerekir.",
     "mandatory":  false,
-    "releaseDate":  "2026-12-26",
+    "releaseDate":  "2026-12-27",
     "dryRun":  false,
     "signed":  true
 }
