@@ -1,11 +1,11 @@
 ﻿{
-    "version":  "1.4.104",
-    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.104.exe",
+    "version":  "1.4.105",
+    "url":  "https://raw.githubusercontent.com/yorgun49/alfonsotech-updates/main/releases/AlfonsoTechSetup_v1.4.105.exe",
     "fallbackUrls":  [
-                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.104.exe"
+                         "https://pub-c5998b126987416a887d82f7ec6d6556.r2.dev/releases/AlfonsoTechSetup_v1.4.105.exe"
                      ],
-    "sha256":  "EDBCCBEBC36F83A8A591FC92F0E2650E4A0DE917217AB0AB1EBEE107F2A8D459",
-    "releaseNotes":  "Hepsiburada, N11, Idefix, PttAvm, Pazarama ve CicekSepeti: siparis durumlari, fatura tutarlari, stok ve fiyat gonderimi, iade ve musteri sorulari duzeltildi. Hepsiburada urunune sonradan eklenen beden artik gonderilebiliyor. Tum bilgisayarlarda guncellenmesi gerekir.",
+    "sha256":  "70C7BDF5DEFB1F03B6F92B8615ACA757F1BCF675536E2177972F1B3E7D1165EA",
+    "releaseNotes":  "Hepsiburada\u0027da iadesi tamamlanan siparişlerin durumu artık İade olarak görünür. Faturası iptal edilen siparişlerde fatura alanında İptal yazar.",
     "mandatory":  false,
     "releaseDate":  "2026-12-27",
     "dryRun":  false,
